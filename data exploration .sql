@@ -39,7 +39,7 @@ GROUP BY
 ORDER BY
     TotalRevenue DESC;
 
--- Q5. Rank departments based on their total revenue within each department category.
+-- Q4. Rank departments based on their total revenue within each department category.
 
 SELECT
     DepartmentCategory,
