@@ -5,7 +5,7 @@
 This project was completed as part of Real-World SQL Projects - 5 Hands-On Case Studies on Coursera. It uses MySQL to clean hospital data and analyze patient visits from 2020 to 2025.
 
 ## Data
-Yearly patient visit tables, with supporting tables for patients, doctors, departments, diagnoses, treatments and payment methods.
+Yearly patient visit tables, with supporting tables for patients, doctors, departments, diagnoses, treatments and payment methods. ( not provided in these files) 
 
 ## Data cleaning
 
