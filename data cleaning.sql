@@ -6,6 +6,15 @@ SELECT * FROM company_db.Dim_Patient ;
 -- Gender values should be either Male or Female
 -- Split CityStateCountry into City, State, and Country columns --
 
+CREATE TABLE DIM_Patient_Clean (
+	PatientID varchar(20) PRIMARY KEY,
+	FullName varchar(120),
+	Gender varchar(10),
+	DOB date,
+	City varchar(50),
+	State varchar(50),
+	Country varchar(50)
+)
 INSERT IGNORE INTO DIM_Patient_Clean (
 		PatientID, FullName, Gender, DOB, City, State, Country
 	)
@@ -41,7 +50,12 @@ FROM Dim_Department;
 -- Drop HOD and DepartmentName columns
 -- Use Specialization as DepartmentName column
 
-
+CREATE TABLE DIM_Department_Clean (
+	DepartmentID Varchar(20) Primary Key,
+	DepartmentName Varchar(100),
+	DepartmentCategory Varchar(100)
+	)
+	
 INSERT IGNORE INTO DIM_Department_Clean (
     DepartmentID, DepartmentName, DepartmentCategory
 )
@@ -68,6 +82,7 @@ FROM PatientVisits_2025;
 
 -- Data Cleaning (Patient Visits Table)
 -- Merge all yearly visit tables (2020–2025) into one consolidated PatientVisits table
+
 
 INSERT IGNORE INTO PatientVisits (
   VisitID, PatientID, DoctorID, DepartmentID, DiagnosisID, TreatmentID,
